@@ -10,7 +10,7 @@ Regla de negocio:
 - Debe devolverse un unico resultado.
 
 ## Requisitos previos
-- Java 17 o superior
+- Java 21 o superior
 - Maven 3.9+
 
 ## Compilacion
