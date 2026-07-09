@@ -1,13 +1,29 @@
+# Maven
 target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# IDEs
 .idea/
 *.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+*.eclipse
+
+# OS
 .DS_Store
+Thumbs.db
 
 # Logs
 *.log
+spring-shell.log
 
-# OS
-Thumbs.db
-
-# VS Code local settings
+# VS Code
 .vscode/

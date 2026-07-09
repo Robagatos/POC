@@ -42,65 +42,41 @@ public class PriceEntity {
     @Column(name = "END_DATE", nullable = false)
     private LocalDateTime endDate;
 
-    /**
-     * @return identificador interno de la entidad.
-     */
+    protected PriceEntity() {
+    }
+
     public Long getId() {
         return id;
     }
 
-    /**
-     * @return identificador de la cadena.
-     */
     public Long getBrandId() {
         return brandId;
     }
 
-    /**
-     * @return identificador del producto.
-     */
     public Long getProductId() {
         return productId;
     }
 
-    /**
-     * @return identificador de la tarifa.
-     */
     public Integer getPriceList() {
         return priceList;
     }
 
-    /**
-     * @return prioridad de aplicacion.
-     */
     public Integer getPriority() {
         return priority;
     }
 
-    /**
-     * @return precio final.
-     */
     public BigDecimal getPrice() {
         return price;
     }
 
-    /**
-     * @return codigo ISO de moneda.
-     */
     public String getCurrency() {
         return currency;
     }
 
-    /**
-     * @return fecha de inicio de validez.
-     */
     public LocalDateTime getStartDate() {
         return startDate;
     }
 
-    /**
-     * @return fecha de fin de validez.
-     */
     public LocalDateTime getEndDate() {
         return endDate;
     }

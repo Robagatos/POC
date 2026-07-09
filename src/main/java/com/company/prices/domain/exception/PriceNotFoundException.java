@@ -2,6 +2,9 @@ package com.company.prices.domain.exception;
 
 public class PriceNotFoundException extends RuntimeException {
 
+    @java.io.Serial
+    private static final long serialVersionUID = 1L;
+
     /**
      * Crea la excepcion cuando no existe precio aplicable.
      *

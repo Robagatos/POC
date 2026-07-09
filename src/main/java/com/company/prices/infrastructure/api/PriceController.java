@@ -1,7 +1,6 @@
 package com.company.prices.infrastructure.api;
 
 import com.company.prices.application.port.in.GetApplicablePriceUseCase;
-import com.company.prices.domain.model.Price;
 import java.time.LocalDateTime;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.MediaType;
@@ -38,14 +37,6 @@ public class PriceController {
             @RequestParam("date") @DateTimeFormat(iso = DateTimeFormat.ISO.DATE_TIME) LocalDateTime date,
             @RequestParam("productId") Long productId,
             @RequestParam("brandId") Long brandId) {
-        Price price = getApplicablePriceUseCase.getApplicablePrice(date, productId, brandId);
-        return new PriceResponse(
-                price.productId(),
-                price.brandId(),
-                price.priceList(),
-                price.startDate(),
-                price.endDate(),
-                price.price(),
-                price.currency());
+        return PriceResponse.from(getApplicablePriceUseCase.getApplicablePrice(date, productId, brandId));
     }
 }

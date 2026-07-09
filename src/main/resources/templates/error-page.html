@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Error {statusCode}</title>
+  <style>
+    body { font-family: Segoe UI, Tahoma, sans-serif; margin: 0; background: #f4f6fb; color: #1e293b; }
+    .wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    .card { max-width: 680px; width: 100%; background: #fff; border-radius: 14px; padding: 28px; box-shadow: 0 10px 30px rgba(15,23,42,.10); }
+    h1 { margin: 0 0 8px 0; font-size: 30px; }
+    p { margin: 0 0 14px 0; line-height: 1.5; }
+    .meta { color: #475569; font-size: 14px; }
+    a { display: inline-block; margin-top: 10px; color: #0f766e; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>Error {statusCode}</h1>
+      <p>{message}</p>
+      <p class="meta">Si estabas probando la API, revisa la ruta y parametros. Para este proyecto usa <strong>/api/prices</strong>.</p>
+      <a href="/h2-console">Ir a H2 Console</a>
+    </section>
+  </main>
+</body>
+</html>

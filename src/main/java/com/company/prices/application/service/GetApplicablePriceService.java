@@ -12,18 +12,10 @@ public class GetApplicablePriceService implements GetApplicablePriceUseCase {
 
     private final LoadApplicablePricePort loadApplicablePricePort;
 
-    /**
-     * Crea el servicio de aplicacion para consulta de precios.
-     *
-     * @param loadApplicablePricePort puerto de salida para acceso a datos.
-     */
     public GetApplicablePriceService(LoadApplicablePricePort loadApplicablePricePort) {
         this.loadApplicablePricePort = loadApplicablePricePort;
     }
 
-    /**
-     * {@inheritDoc}
-     */
     @Override
     public Price getApplicablePrice(LocalDateTime applicationDate, Long productId, Long brandId) {
         return loadApplicablePricePort

@@ -208,6 +208,29 @@ LIMIT 1
 - ✅ **Testing**: Coverage adecuado, tests claros y sin datos hardcoded
 - ✅ **Manejo Excepciones**: 404 cuando no hay precio, validaciones de entrada
 
+### Criticas de cliente a mejorar:
+Criterios de enunciado & info cliente:
+- Eficiencia de la extracción de datos
+- Claridad de código
+
+Eficiencia:
+- Se detecta que la solución de extracción y/o persistencia de datos podría ser más eficiente para mayor escalabilidad
+- Se detecta que las estructuras de datos utilizadas podrían ser más eficientes
+- Se detecta que se añade complejidad algorítmica extra a la solución
+
+Testing:
+- Se han detectado errores en el testing, podrían ser por clases vacías, validación de resultados, cobertura
+- Se han detectado puntos de mejora en las pruebas unitarias
+
+Cláridad código:
+- Se detecta que no se cumplen los estándares para una buena claridad de código
+
+Control versiones:
+- Se detecta que no se han utilizado los estándares en el trabajo de control de versiones
+
+Configuración:
+- Se detecta que el fichero de configuración no está optimizado o no está correctamente configurado
+
 ## 📚 Archivos Referencia
 
 - [TestJava2026.txt](TestJava2026.txt) - Descripción completa de requisitos y casos de test
